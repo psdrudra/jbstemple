@@ -1,2 +1,0 @@
-# jbstemple
-Meharan Jagannath Dham
